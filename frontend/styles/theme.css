@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --canvas: #f3f6fc;
+  --surface: white;
+  --ink: #182647;
+  --muted: #536585;
+  --blue: #1953d6;
+  --line: #e6ebf4;
+  --edge: #c4cee2;
+  --tint: #edf3ff;
+  --hover: #d9e6ff;
+  --subtle: #f4f7fd;
+  --danger: #b22c40;
+  --heart: #be2457;
+  --sun: #d88600;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0c1220;
+  --surface: #161f32;
+  --ink: #f0f4ff;
+  --muted: #b1c1db;
+  --blue: #91baff;
+  --line: #304059;
+  --edge: #506480;
+  --tint: #203656;
+  --hover: #304a70;
+  --subtle: #0f192b;
+  --danger: #ffa4ac;
+  --heart: #ff84ad;
+  --sun: #c3d5ff;
+}
+.theme {
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--sun);
+}
+.theme:hover {
+  color: var(--sun);
+}
+textarea {
+  background: transparent;
+}
+input:not([hidden]) {
+  background: var(--subtle);
+}
+textarea::placeholder,
+input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+[data-theme="dark"] .avatar {
+  background: hsl(var(--tone) 46% 24%);
+  color: hsl(var(--tone) 88% 84%);
+}
+[data-theme="dark"] dialog::backdrop {
+  background: #020713aa;
+}

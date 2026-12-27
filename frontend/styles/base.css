@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+.row,
+.avatar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted);
+}
+button:hover,
+.soft {
+  color: var(--blue);
+  background: var(--tint);
+}
+.soft:hover {
+  background: var(--hover);
+}
+.primary {
+  background: #245dea;
+  color: white;
+  padding: 10px 20px;
+}
+.primary:hover {
+  background: #184acc;
+  color: white;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #619aff;
+  outline-offset: 2px;
+}
+main,
+header .row {
+  width: min(680px, 94%);
+  margin: auto;
+}
+header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+header .row {
+  height: 70px;
+  font-weight: 800;
+  font-size: 25px;
+  letter-spacing: -1px;
+  gap: 9px;
+}
+.push {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+header button {
+  flex: none;
+}
+main {
+  padding: 22px 0 80px;
+}
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: -0.8px;
+}
+h1 {
+  font-size: 34px;
+  line-height: 1.3;
+  margin: 3px 0;
+}
+h2 {
+  font-size: 20px;
+}
+.card,
+dialog {
+  padding: 20px;
+  background: var(--surface);
+  border-radius: 20px;
+  box-shadow: 0 4px 18px #233c7007;
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  margin-bottom: 15px;
+}
+.avatar {
+  flex: none;
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  justify-content: center;
+  font-weight: 700;
+  background: hsl(var(--tone) 90% 94%);
+  color: hsl(var(--tone) 74% 39%);
+}

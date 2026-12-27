@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 140" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg"><stop stop-color="#184ad1"/><stop offset="1" stop-color="#5773fa"/></linearGradient>
+<linearGradient id="planet" x2=".6" y2="1"><stop stop-color="#fff7cc"/><stop offset=".5" stop-color="#ffb78d"/><stop offset="1" stop-color="#ff7899"/></linearGradient>
+<clipPath id="disk"><circle cx="537" cy="75" r="51"/></clipPath>
+</defs>
+<path fill="url(#bg)" d="M0 0h680v140H0z"/>
+<g fill="none" stroke="#fff" opacity=".2" transform="rotate(-20 530 75)"><ellipse cx="530" cy="75" rx="154" ry="54"/><ellipse cx="530" cy="75" rx="211" ry="80"/></g>
+<g transform="rotate(-23 537 75)">
+<ellipse cx="537" cy="75" rx="102" ry="18" fill="none" stroke="#bedfff" stroke-width="8"/>
+<circle cx="537" cy="75" r="51" fill="url(#planet)"/>
+<g clip-path="url(#disk)" stroke="#fff" fill="none" opacity=".26"><path d="M465 39q80 29 145 5m-151 17q83 28 159 3m-143 23q43 26 149 18" stroke-width="10"/></g>
+<path d="M435 75a102 18 0 0 0 204 0" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g fill="#fff"><circle cx="398" cy="42" r="2"/><circle cx="330" cy="77" r="1.5"/><circle cx="618" cy="99" r="2"/><path d="m382 87 2 8 8 2-8 2-2 8-2-8-8-2 8-2zm249-72 2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></g>
+<circle cx="444" cy="30" r="7" fill="#75e2fa"/><circle cx="658" cy="74" r="10" fill="#99bcff"/>
+</svg>

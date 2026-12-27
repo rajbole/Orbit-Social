@@ -1,0 +1,25 @@
+dialog {
+  margin: auto;
+  width: min(400px, 92%);
+  color: inherit;
+  padding: 30px;
+}
+dialog::backdrop {
+  background: #11214677;
+  backdrop-filter: blur(4px);
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 16px;
+}
+label input {
+  margin-top: 5px;
+  font-weight: 400;
+}
+dialog button:not(.close) {
+  width: 100%;
+}
+.switch {
+  margin-top: 10px;
+}

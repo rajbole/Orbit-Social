@@ -1,0 +1,48 @@
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(115deg, #1762ed, #434ce0);
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -3px 18px #10296015;
+}
+nav button {
+  width: min(20%, 136px);
+  color: #edf2ff;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 0;
+  font-size: 11px;
+}
+nav button.active {
+  background: white;
+  color: #2254d5;
+  border-radius: 16px;
+  margin: 3px 0;
+  padding: 4px 0;
+}
+.fab {
+  position: fixed;
+  bottom: calc(77px + env(safe-area-inset-bottom));
+  right: max(12px, calc(50% - 400px));
+  box-shadow: 0 4px 14px #164abc45;
+  z-index: 3;
+}
+.fab svg {
+  width: 24px;
+  height: 24px;
+}
+@media (max-width: 420px) {
+  .filters button {
+    font-size: 12px;
+    padding: 8px 11px;
+  }
+}
+nav button:not(.active):hover {
+  background: #ffffff1a;
+  color: white;
+}

@@ -1,0 +1,100 @@
+.composer > .row:first-child {
+  align-items: flex-start;
+}
+textarea {
+  border: 0;
+  width: 100%;
+  resize: vertical;
+  min-height: 62px;
+  max-height: 260px;
+  padding: 10px 4px;
+}
+.footer,
+.actions,
+.thread {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin-top: 10px;
+}
+.footer button:first-child svg,
+small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.copy,
+.thread p {
+  white-space: pre-wrap;
+}
+.media,
+.preview img {
+  width: 100%;
+  display: block;
+  object-fit: contain;
+  max-height: 530px;
+  border-radius: 14px;
+  background: var(--subtle);
+  margin: 15px 0;
+}
+.preview {
+  position: relative;
+}
+.preview img {
+  max-height: 230px;
+}
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--tint);
+  width: 34px;
+  height: 34px;
+  font-size: 22px;
+}
+.actions {
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding-top: 8px;
+  margin-bottom: -9px;
+}
+.liked {
+  color: var(--heart);
+}
+.who {
+  margin-left: auto;
+  font-size: 12px;
+}
+.thread p {
+  padding: 12px 16px;
+  background: var(--subtle);
+  border-radius: 14px;
+  margin: 0 0 10px;
+}
+.thread b {
+  display: block;
+  font-size: 13px;
+}
+input:not([hidden]) {
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+}
+.center {
+  text-align: center;
+  color: var(--muted);
+  padding: 36px 12px;
+}
+.center h2 {
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.more,
+.center button {
+  margin: 10px auto;
+}
+[role="alert"] {
+  color: var(--danger);
+}
